@@ -1,0 +1,14 @@
+# The ClinVar release is ~300 MB and is a versioned public download, not
+# repository content. run_analysis.py takes its path as an argument.
+data/raw/
+data/processed/
+*.parquet
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+.DS_Store

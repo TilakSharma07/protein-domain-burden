@@ -1,0 +1,7 @@
+{
+  "domains_tested": 174,
+  "pathogenic_enriched": 62,
+  "benign_enriched": 28,
+  "enriched_in_both": 0,
+  "enriched_in_neither": 84
+}

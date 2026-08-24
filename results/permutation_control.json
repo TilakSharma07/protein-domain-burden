@@ -1,0 +1,10 @@
+{
+  "n_permutations": 200,
+  "q_threshold": 0.05,
+  "observed_significant_domains": 62,
+  "null_mean": 0.005,
+  "null_median": 0.0,
+  "null_q95": 0.0,
+  "null_max": 1,
+  "empirical_p": 0.004975124378109453
+}
