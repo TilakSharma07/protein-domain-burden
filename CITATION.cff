@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "protein-domain-burden: Conserved-domain burden of ClinVar missense variants across clinically interpreted genes"
+type: software
+authors:
+  - given-names: Tilak
+    family-names: Sharma
+    email: tilaksharma273@gmail.com
+    affiliation: "Independent researcher, Baran, Rajasthan, India"
+    orcid: "https://orcid.org/0009-0002-8764-904X"
+repository-code: "https://github.com/TilakSharma07/protein-domain-burden"
+url: "https://tilaksharma07.github.io"
+license: MIT
+keywords:
+  - "ClinVar"
+  - "missense variants"
+  - "conserved domains"
+  - "CDD"
+  - "burden analysis"
+  - "permutation control"
